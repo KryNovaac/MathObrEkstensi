@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Otomasi Penjawab Soal",
+  "version": "1.0",
+  "description": "Membaca soal matematika dan mengisi jawaban otomatis",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
